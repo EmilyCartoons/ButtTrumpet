@@ -13,3 +13,11 @@ https://emilycartoons.itch.io/butttrumpet
 
 Game design by Emily — Emily Cartoons.
 https://emilycartoons.com
+
+## Backup files
+
+The itch zip contained 1 file: `index.html` (15,748,831 bytes, SHA-256 `8c20c47fd7467a1e5ab977bcf547460f431dfc64453b8b114f8d754d30c4e5c7`), with art embedded as data URIs. It was too large for a single GitHub push through Muse, so it is stored exactly in 5 parts under `parts/`. Reassemble with:
+
+```sh
+cat parts/index.html.part-* > index.html
+```
