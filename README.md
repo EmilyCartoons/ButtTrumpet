@@ -1,23 +1,16 @@
 # ButtTrumpet
 
-Medieval-manuscript balance/hoop game by Emily Cartoons.
+He lost his other half. He found a trumpet. He sings butt music, running backwards.
 
-ButtTrumpet lost his other half. He searches for it through the acts of the fair, facing the crowd and running backwards, singing butt music through his golden trumpet. Win an act, win a page of his story. Only Act I is live now — 7 more acts are still being built, and when all eight pages are won, the book is put together.
+Acts I–III live; Acts IV–IX being built. Win an act, win a story page — nine in all.
 
-- **Act I — There and Back Again:** Cross the rope left to right, then right to left. Hold to puff and push your balance back; release to let it drift. Triple-puff to flap the goose away.
+Play free: https://emilycartoons.itch.io/butttrumpet
 
-Painted medieval manuscript world, animated start scene, crowd, musicians, angels and one rude goose. 16th-century consort music. Mouse, touch or Space.
+- Act I — The Great Fling. Load, pull, FLING into the holes.
+- Act II — There and Back Again. Beam, gold note, goose.
+- Act III — Through Rings of Fire. Knee jump, then splits.
 
-Play it:
-https://emilycartoons.itch.io/butttrumpet
+Real medieval machines in simple form, painted manuscript world, original art. 18 languages, slower song per act, progress saved. Open index.html to play locally.
 
+The liquidity continueth until morale improveth.
 Game design by Emily — Emily Cartoons.
-https://emilycartoons.com
-
-## Backup files
-
-The itch zip contained 1 file: `index.html` (15,748,831 bytes, SHA-256 `8c20c47fd7467a1e5ab977bcf547460f431dfc64453b8b114f8d754d30c4e5c7`), with art embedded as data URIs. It was too large for a single GitHub push through Muse, so it is stored exactly in 5 parts under `parts/`. Reassemble with:
-
-```sh
-cat parts/index.html.part-* > index.html
-```
