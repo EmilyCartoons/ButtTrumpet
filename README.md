@@ -12,7 +12,7 @@ Play free:
 - Act II — There and Back Again. Beam, gold note, goose.
 - Act III — Through Rings of Fire. Knee jump, then splits.
 
-v2: new unified sprites — dog used, cat separate. Final build backup: butttrumpet-fixed-v2.zip (index.html at root).
+v3 (final): ghosting fix. Final build backup: butttrumpet-fixed-v3.zip (index.html at root). v2: new unified sprites — dog used, cat separate.
 
 Real medieval machines in simple form, painted manuscript world, original art. 18 languages, slower song per act, progress saved. Open index.html to play locally.
 
